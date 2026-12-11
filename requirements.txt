@@ -2,4 +2,6 @@ streamlit==1.30.0
 pandas==2.2.1
 plotly==5.20.0
 supabase==2.27.3
-numpy>=2.0.0
+# Streamlit 1.30 requires numpy<2. pyarrow 26+ requires numpy>=2 and fails on import.
+numpy>=1.26.4,<2
+pyarrow>=15,<26
